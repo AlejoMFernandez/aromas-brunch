@@ -235,3 +235,4 @@ html.oculta-pill .kit-demo-pill{opacity:0;transform:translateY(12px);pointer-eve
 .somos__nota{margin-top:26px}
 :root{--kit-qty-w:112px;--kit-qty-h:44px}
 html.pop-abierto .kit-fab,html.pop-abierto .kit-demo-pill{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
