@@ -1,0 +1,1079 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "aromas-brunch",
+ "nombre": "Aromas Brunch & Coffee",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491169798079",
+ "instagram": "aromasbrunch",
+ "prefijoPedido": "AR",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.png",
+  "logoPanel": "img/logo-claro.png",
+  "favicon": "img/favicon.png",
+  "logoClaro": "img/logo-claro.png",
+  "isotipo": "img/isotipo.png",
+  "colores": {
+   "fondo": "#F4F2ED",
+   "superficie": "#FFFFFF",
+   "texto": "#1E2923",
+   "primario": "#2F473B",
+   "acento": "#A7B39A",
+   "borde": "#D9D6CC"
+  },
+  "fuentes": {
+   "titulos": "'Outfit', sans-serif",
+   "texto": "'DM Sans', sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "pildora",
+   "sombra": "suave",
+   "borde": "1px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:30",
+    "20:30"
+   ]
+  ],
+  "mar": [
+   [
+    "08:30",
+    "20:30"
+   ]
+  ],
+  "mie": [
+   [
+    "08:30",
+    "20:30"
+   ]
+  ],
+  "jue": [
+   [
+    "08:30",
+    "20:30"
+   ]
+  ],
+  "vie": [
+   [
+    "08:30",
+    "20:30"
+   ]
+  ],
+  "sab": [
+   [
+    "09:30",
+    "21:00"
+   ]
+  ],
+  "dom": [
+   [
+    "09:30",
+    "21:00"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "recoleta",
+   "nombre": "Recoleta",
+   "direccion": "Agüero 2151",
+   "whatsapp": "5491169798079",
+   "horarios": {
+    "lun": [
+     [
+      "08:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "08:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "08:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "08:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "08:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "09:30",
+      "21:00"
+     ]
+    ],
+    "dom": [
+     [
+      "09:30",
+      "21:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "palermo",
+   "nombre": "Palermo Hollywood",
+   "direccion": "Ángel J. Carranza 2083",
+   "whatsapp": "5491130300864",
+   "horarios": {
+    "lun": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "mar": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "mie": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "jue": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "vie": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "sab": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ],
+    "dom": [
+     [
+      "09:00",
+      "19:30"
+     ]
+    ]
+   }
+  }
+ ],
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "sinPrecio": "a_confirmar",
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 15,
+   "asap": true
+  },
+  "encargo": {
+   "anticipacionHoras": 2,
+   "diasAdelante": 14,
+   "franjas": [
+    {
+     "id": "manana",
+     "nombre": "Mañana",
+     "desde": "09:30",
+     "hasta": "13:00"
+    },
+    {
+     "id": "tarde",
+     "nombre": "Tarde",
+     "desde": "15:00",
+     "hasta": "19:30"
+    }
+   ]
+  },
+  "casillas": [
+   {
+    "id": "efectivo",
+    "label": "Pago en efectivo al retirar",
+    "sub": "20% off en todos los brunch",
+    "descuentoPct": 20,
+    "categorias": [
+     "brunch"
+    ]
+   }
+  ]
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "brunch",
+    "nombre": "Brunch all day"
+   },
+   {
+    "id": "arepas",
+    "nombre": "Arepas y cachapas"
+   },
+   {
+    "id": "tequenos",
+    "nombre": "Tequeños y pastelitos"
+   },
+   {
+    "id": "tostadas",
+    "nombre": "Tostadas y avocados"
+   },
+   {
+    "id": "pancakes",
+    "nombre": "Pancakes y waffles"
+   },
+   {
+    "id": "bowls",
+    "nombre": "Yogurt y bowls"
+   },
+   {
+    "id": "cafe",
+    "nombre": "Café de especialidad"
+   },
+   {
+    "id": "jugos",
+    "nombre": "Jugos y licuados"
+   },
+   {
+    "id": "porciones",
+    "nombre": "Tortas (porción)"
+   },
+   {
+    "id": "promos",
+    "nombre": "Promos todo el día"
+   },
+   {
+    "id": "tortas",
+    "nombre": "Tortas enteras por encargo",
+    "anticipacionHoras": 48,
+    "sena": 0.5
+   }
+  ],
+  "productos": [
+   {
+    "id": "brunch-aromas",
+    "categoria": "brunch",
+    "nombre": "Brunch Aromas",
+    "descripcion": "Para 2: tostado de jamón y queso o 2 tostadas de masa madre, 4 huevos revueltos, 3 tequeños o 2 chipá, 2 infusiones, 2 shots de naranja, budín del día y 2 medialunas.",
+    "precio": null,
+    "foto": "img/tabla-s.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "brunch-primavera",
+    "categoria": "brunch",
+    "nombre": "Brunch Primavera",
+    "descripcion": "2 avocados en waffle de chipá, 3 tostadas francesas con miel y mermelada, 3 tequeños, 2 chipá, budín, 2 exprimidos y 2 cafés.",
+    "precio": null,
+    "foto": "img/tequenos-s.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-americano",
+    "categoria": "brunch",
+    "nombre": "Brunch Americano",
+    "descripcion": "4 huevos revueltos, bacon, 3 pancakes con miel, 3 tequeños, 2 infusiones, 2 shots de naranja, budín y frutas.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-summer",
+    "categoria": "brunch",
+    "nombre": "Brunch Summer",
+    "descripcion": "2 copas de yogur griego con granola y frutas, 4 huevos revueltos con cherry, 2 tostadas de masa madre, 2 exprimidos, torta y cookie.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-friend",
+    "categoria": "brunch",
+    "nombre": "Brunch Friend",
+    "descripcion": "2 avocado toast, 2 medialunas de masa madre, 3 tequeños, cookie, torta, 2 cafés y 2 exprimidos.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-winter",
+    "categoria": "brunch",
+    "nombre": "Brunch Winter",
+    "descripcion": "4 waffles con Nutella y frutas, 4 huevos revueltos con panceta, croissant de jamón y queso, tequeños, 2 chocolatadas o cafés y torta.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-keto",
+    "categoria": "brunch",
+    "nombre": "Brunch Keto",
+    "descripcion": "Canastas de harina de almendras con salmón y palta, yogur griego con granola keto, chipá keto, budín keto y 2 cafés.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-vegano",
+    "categoria": "brunch",
+    "nombre": "Brunch Vegano",
+    "descripcion": "2 avocados en masa madre con queso de almendras, ensalada mixta, ensalada de frutas, medialunas y alfajores veganos, 2 licuados.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "arepa-suprema-palta",
+    "categoria": "arepas",
+    "nombre": "Arepa de suprema y crema de palta",
+    "descripcion": "Como la reina pepiada de Caracas.",
+    "precio": null,
+    "foto": "img/arepa-s.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "arepa-carne-guaca",
+    "categoria": "arepas",
+    "nombre": "Arepa con carne y guacamole",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/v-arepa-s.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "arepa-carne-queso",
+    "categoria": "arepas",
+    "nombre": "Arepa de carne deshebrada y queso",
+    "descripcion": "Queso amarillo rallado y palta.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "arepa-proteica",
+    "categoria": "arepas",
+    "nombre": "Arepa proteica",
+    "descripcion": "Huevo, palta y queso.",
+    "precio": null,
+    "foto": "img/v-arepa-palta-s.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "arepa-jyq",
+    "categoria": "arepas",
+    "nombre": "Arepa de jamón y queso venezolano",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "arepa-vegana",
+    "categoria": "arepas",
+    "nombre": "Arepa vegana",
+    "descripcion": "Palta, queso crema de almendras y tomates confitados.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "cachapa-carne",
+    "categoria": "arepas",
+    "nombre": "Cachapa de carne deshebrada",
+    "descripcion": "Maíz dulce a la plancha, con queso.",
+    "precio": null,
+    "foto": "img/cachapa-s.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "cachapa-queso",
+    "categoria": "arepas",
+    "nombre": "Cachapa de queso venezolano",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/v-cachapa-s.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "cachapa-bondiola",
+    "categoria": "arepas",
+    "nombre": "Cachapa de bondiola",
+    "descripcion": "A la barbacoa y queso.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tequenos",
+    "categoria": "tequenos",
+    "nombre": "Tequeños de queso",
+    "descripcion": "Con salsa de la casa.",
+    "precio": null,
+    "foto": "img/v-tequenos-s.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "variantes": [
+     {
+      "id": "3",
+      "nombre": "3 unidades",
+      "precio": null
+     },
+     {
+      "id": "6",
+      "nombre": "6 unidades",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "pastelitos",
+    "categoria": "tequenos",
+    "nombre": "Pastelitos venezolanos",
+    "descripcion": "Hechos con masa de tequeño.",
+    "precio": null,
+    "foto": "img/v-pastelitos-s.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "sabor",
+      "nombre": "Sabor",
+      "valores": [
+       {
+        "id": "queso",
+        "nombre": "Queso"
+       },
+       {
+        "id": "queso-papa",
+        "nombre": "Queso y papa"
+       },
+       {
+        "id": "pollo",
+        "nombre": "Pollo"
+       },
+       {
+        "id": "carne-deshebrada",
+        "nombre": "Carne deshebrada"
+       },
+       {
+        "id": "carne-picada",
+        "nombre": "Carne picada"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pan-jamon",
+    "categoria": "tequenos",
+    "nombre": "Pan de jamón y queso",
+    "descripcion": "Crema o venezolano.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "avocado-cherry",
+    "categoria": "tostadas",
+    "nombre": "Avocado toast con tomate cherry",
+    "descripcion": "Huevos revueltos, palta en abanico y sésamo.",
+    "precio": null,
+    "foto": "img/palta-s.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "avocado-toast",
+    "categoria": "tostadas",
+    "nombre": "Avocado toast",
+    "descripcion": "Pan de masa madre, queso crema, huevos y palta.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "avocado-salmon",
+    "categoria": "tostadas",
+    "nombre": "Avocado de salmón",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tostada-francesa",
+    "categoria": "tostadas",
+    "nombre": "Tostada francesa",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tostado-masa-madre",
+    "categoria": "tostadas",
+    "nombre": "Tostado de masa madre con jamón y queso",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "croissant-ddl",
+    "categoria": "tostadas",
+    "nombre": "Croissant de dulce de leche",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "croissant-nutella",
+    "categoria": "tostadas",
+    "nombre": "Croissant de Nutella",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pancakes-nutella",
+    "categoria": "pancakes",
+    "nombre": "Pancakes con Nutella, frutilla y banana",
+    "descripcion": "x3, con azúcar impalpable.",
+    "precio": null,
+    "foto": "img/pancakes-s.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "pancakes-miel",
+    "categoria": "pancakes",
+    "nombre": "Pancakes con miel y frutas de estación",
+    "descripcion": "x3.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pancakes-maple",
+    "categoria": "pancakes",
+    "nombre": "Pancakes con maple y frutas",
+    "descripcion": "x3, maple de arce canadiense.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pancakes-ddl",
+    "categoria": "pancakes",
+    "nombre": "Pancakes con dulce de leche, frutilla y banana",
+    "descripcion": "x3.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "waffles-miel",
+    "categoria": "pancakes",
+    "nombre": "Waffles con miel y frutas de estación",
+    "descripcion": "x3.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "waffles-frios",
+    "categoria": "pancakes",
+    "nombre": "Waffles fríos",
+    "descripcion": "3 waffles con 3 bochas de helado.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "waffles-chipa",
+    "categoria": "pancakes",
+    "nombre": "Waffles de chipá con Nutella y frutillas",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "yogurt-griego",
+    "categoria": "bowls",
+    "nombre": "Yogur griego 400 g",
+    "descripcion": "Granola alta en fibra, compota de frutas de estación y miel.",
+    "precio": null,
+    "foto": "img/bowl-s.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "ensalada-primavera",
+    "categoria": "bowls",
+    "nombre": "Ensalada Primavera",
+    "descripcion": "Burrata, rúcula, cherry, palta y palmitos.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "ensalada-salmon",
+    "categoria": "bowls",
+    "nombre": "Ensalada de salmón ahumado",
+    "descripcion": "Lechuga, rúcula, cherry y palta.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "ensalada-cesar",
+    "categoria": "bowls",
+    "nombre": "Ensalada César",
+    "descripcion": "Pollo, crutones y parmesano.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "bowl-sushi",
+    "categoria": "bowls",
+    "nombre": "Bowl sushi",
+    "descripcion": "Arroz, nori, palta, salmón ahumado, queso crema y pepino.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "flat-white",
+    "categoria": "cafe",
+    "nombre": "Flat white",
+    "descripcion": "Granos de especialidad de Brasil o Colombia.",
+    "precio": null,
+    "foto": "img/cafe-s.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "espresso",
+    "categoria": "cafe",
+    "nombre": "Espresso",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "latte",
+    "categoria": "cafe",
+    "nombre": "Latte",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capuccino",
+    "categoria": "cafe",
+    "nombre": "Capuccino",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cafe-con-leche",
+    "categoria": "cafe",
+    "nombre": "Café con leche mediano",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "caramel-latte",
+    "categoria": "cafe",
+    "nombre": "Caramel latte",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "ice-latte",
+    "categoria": "cafe",
+    "nombre": "Ice coffee latte",
+    "descripcion": "Con crema y jarabe.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "exprimido",
+    "categoria": "jugos",
+    "nombre": "Exprimido de naranja",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "limonada",
+    "categoria": "jugos",
+    "nombre": "Limonada",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "licuado-frutilla-banana",
+    "categoria": "jugos",
+    "nombre": "Licuado de frutilla y banana",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "mango-anana",
+    "categoria": "jugos",
+    "nombre": "Licuado de mango y ananá",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "maracuya",
+    "categoria": "jugos",
+    "nombre": "Jugo de maracuyá",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "frutos-rojos-jengibre",
+    "categoria": "jugos",
+    "nombre": "Frutos rojos, jengibre, miel y canela",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "porcion-red-velvet",
+    "categoria": "porciones",
+    "nombre": "Red velvet",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "porcion-matilda",
+    "categoria": "porciones",
+    "nombre": "Matilda",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "porcion-chocotorta",
+    "categoria": "porciones",
+    "nombre": "Chocotorta",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "porcion-limon",
+    "categoria": "porciones",
+    "nombre": "Limón pie",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "porcion-cheesecake",
+    "categoria": "porciones",
+    "nombre": "Cheesecake de frutos rojos",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "porcion-tiramisu",
+    "categoria": "porciones",
+    "nombre": "Tiramisú",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "promo-medialunas",
+    "categoria": "promos",
+    "nombre": "2 medialunas + café mediano",
+    "descripcion": "O infusión.",
+    "precio": 4800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "promo-budin",
+    "categoria": "promos",
+    "nombre": "Porción de budín + café",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "promo-tostadas",
+    "categoria": "promos",
+    "nombre": "2 tostadas de masa madre + café",
+    "descripcion": "Con queso crema y mermelada.",
+    "precio": 9900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "promo-tequenos",
+    "categoria": "promos",
+    "nombre": "3 tequeños + café jarrito",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "torta-cheesecake",
+    "categoria": "tortas",
+    "nombre": "Cheesecake de frutos rojos",
+    "descripcion": "Entera, por encargo con 48 hs.",
+    "precio": null,
+    "foto": "img/t-cheesecake-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "torta-limon",
+    "categoria": "tortas",
+    "nombre": "Limón pie",
+    "descripcion": "Entera, por encargo con 48 hs.",
+    "precio": null,
+    "foto": "img/t-limon-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "torta-matilda",
+    "categoria": "tortas",
+    "nombre": "Matilda",
+    "descripcion": "Entera, por encargo con 48 hs.",
+    "precio": null,
+    "foto": "img/t-matilda-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "torta-redvelvet",
+    "categoria": "tortas",
+    "nombre": "Red velvet",
+    "descripcion": "Entera, por encargo con 48 hs.",
+    "precio": null,
+    "foto": "img/t-redvelvet-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "torta-chocotorta",
+    "categoria": "tortas",
+    "nombre": "Chocotorta",
+    "descripcion": "Entera, por encargo con 48 hs.",
+    "precio": null,
+    "foto": "img/t-chocotorta-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "torta-selva",
+    "categoria": "tortas",
+    "nombre": "Selva negra",
+    "descripcion": "Entera, por encargo con 48 hs.",
+    "precio": null,
+    "foto": "img/t-selva-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   },
+   {
+    "id": "torta-decorada",
+    "categoria": "tortas",
+    "nombre": "Torta decorada a pedido",
+    "descripcion": "Contanos la temática y el sabor.",
+    "precio": null,
+    "foto": "img/t-decorada-s.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "18",
+      "nombre": "18 cm",
+      "precio": null
+     },
+     {
+      "id": "24",
+      "nombre": "24 cm",
+      "precio": null
+     }
+    ]
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu bandeja",
+  "carritoVacioSub": "Elegí algo rico de la carta y aparece acá."
+ }
+}
